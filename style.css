@@ -1,0 +1,34 @@
+body{
+    font-family: Impact, Haettenschweiler, 'Arial narrowgit  Bold', sans-serif;
+    background-color: rgb(200, 198, 144);
+    text-align: center;
+    margin-top: 100px;
+}
+h1{
+    color: #a56161;
+    font-size: 35px;
+}
+form{
+    background-color: whitesmoke;
+    width: 350px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgb(227, 227, 21);
+}
+input{
+    display: block;
+    width: 90%;
+    padding: 12px;
+    margin: 15px auto;
+    border: 1px solid rgb(226, 139, 111);
+    border-radius: 5px;
+    font-size: 16px;
+}
+button{
+    width: 95%;
+    padding: 12px;
+    color: white;
+    background-color: #a56161;
+    font-size: 17px;
+}
